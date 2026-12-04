@@ -58,6 +58,7 @@ Managed services that turn URLs into LLM-ready Markdown or JSON. JS rendering, p
 - [Zyte](https://www.zyte.com/) - Scraping API with AI extraction. Formerly Scrapinghub. Paid.
 - [ScrapingBee](https://www.scrapingbee.com/) - JS rendering, AI extraction, Markdown, and Google SERP support. Free trial and paid plans.
 - [ZenRows](https://www.zenrows.com/) - Anti-bot focused scraping API with Markdown output. Free trial and paid plans.
+- [Apex Flow Web Scraper](https://webscraper.apexflowlabs.com/) - Firecrawl-compatible API that turns web pages, PDFs and DOCX into clean Markdown, with crawl, site map, change diffs and a hosted MCP server. 1,000 free credits, paid plans from $49/mo for 100,000 pages.
 - [Oxylabs](https://oxylabs.io/) - Proxies plus a Web Scraper API with adaptive parsing. Paid.
 - [Spider](https://spider.cloud/) - Concurrent crawler and scraper API with LLM-ready output. Free tier and paid plans.
 - [WebScraping.AI](https://webscraping.ai/) - Scraping API with question-answering and field-extraction endpoints. Free tier and paid plans.
