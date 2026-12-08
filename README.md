@@ -75,6 +75,7 @@ Headless browsers designed for AI agents and scrapers.
 - [Hyperbrowser](https://www.hyperbrowser.ai/) - Browser platform with stealth, scraping, and agent endpoints. Free tier and paid plans.
 - [Anchor Browser](https://anchorbrowser.io/) - Browser API with built-in auth and session persistence. Paid.
 - [Browserless](https://www.browserless.io/) - Headless Chrome as a service. Free tier and paid plans.
+- [Browser Use Cloud](https://browser-use.com/cloud-browsers) - Hosted stealth Chromium over CDP with CAPTCHA solving and residential proxies. Pay as you go, $1 free credit.
 - [Obscura](https://github.com/h4ckf0r0day/obscura) - Rust-based headless browser. CDP-compatible with Puppeteer and Playwright. Built-in stealth and tracker blocking. ![GitHub Repo stars](https://img.shields.io/github/stars/h4ckf0r0day/obscura?style=social)
 - [Browserable](https://github.com/browserable/browserable) - Open-source, self-hostable browser automation library. ![GitHub Repo stars](https://img.shields.io/github/stars/browserable/browserable?style=social)
 
