@@ -124,6 +124,7 @@ Search APIs that return structured, LLM-friendly results with full-page content.
 - [NetNut](https://netnut.io/) - ISP and residential proxy network.
 - [ZenRows](https://www.zenrows.com/) - Anti-bot proxy and scraping API.
 - [ScraperAPI](https://www.scraperapi.com/) - Proxy rotation and CAPTCHA handling.
+- [proxy.monster](https://proxy.monster/) - Residential, ISP, datacenter and IPv6 proxies with a remote MCP server so AI agents can fetch proxy lists and code. Paid, from $1.50/GB.
 
 ## Datasets
 
