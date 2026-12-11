@@ -65,6 +65,7 @@ Managed services that turn URLs into LLM-ready Markdown or JSON. JS rendering, p
 - [Kadoa](https://www.kadoa.com/) - Self-healing extraction that adapts when sites change. Paid.
 - [Expand.ai](https://www.expand.ai/) - Turns any website into a type-safe API. Paid.
 - [Reworkd](https://reworkd.ai/) - Agentic AI for no-code structured extraction. Paid.
+- [FetchX](https://fetchx.ai) - Web scraping API and web unblocker. Returns HTML, markdown, JSON or screenshots; escalates to proxies and a browser when needed. 1,000 free trial credits, then pay only for success.
 
 ## Browser Infrastructure for AI
 
