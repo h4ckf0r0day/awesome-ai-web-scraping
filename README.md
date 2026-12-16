@@ -101,6 +101,7 @@ Visual or point-and-click tools that use AI to extract data without writing code
 - [Puppeteer MCP](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer) - Browser automation for scraping and interaction.
 - [Apify MCP](https://github.com/apify/actors-mcp-server) - Run any Apify Actor as an MCP tool. ![GitHub Repo stars](https://img.shields.io/github/stars/apify/actors-mcp-server?style=social)
 - [WebScraping.AI MCP](https://webscraping.ai/docs/mcp) - MCP integration for WebScraping.AI's extraction tools.
+- [Zeitgeist AI RAG & B2B Data MCP](https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server) - Zero-browser MCP server (local `stdio` + hosted Streamable HTTP) for SEC EDGAR 10-K/10-Q XBRL, Shopify SKU pricing, B2B lead & SaaS stack extraction, YouTube timestamped chapters, and arXiv/PubMed Markdown RAG chunks. ![GitHub Repo stars](https://img.shields.io/github/stars/yy3350008-lgtm/apify-b2b-rag-mcp-server?style=social)
 
 ## Web Search APIs for LLMs
 
