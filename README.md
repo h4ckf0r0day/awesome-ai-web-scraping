@@ -65,6 +65,7 @@ Managed services that turn URLs into LLM-ready Markdown or JSON. JS rendering, p
 - [Kadoa](https://www.kadoa.com/) - Self-healing extraction that adapts when sites change. Paid.
 - [Expand.ai](https://www.expand.ai/) - Turns any website into a type-safe API. Paid.
 - [Reworkd](https://reworkd.ai/) - Agentic AI for no-code structured extraction. Paid.
+- [Website to Markdown Crawler](https://apify.com/rel8ble/website-to-markdown-crawler) - Apify actor that turns URL lists, sitemaps or whole docs sections into LLM-ready Markdown with token estimates and content hashes; plain HTTP, no JS rendering or anti-bot bypass. Pay per page ($0.30 per 1,000).
 
 ## Browser Infrastructure for AI
 
