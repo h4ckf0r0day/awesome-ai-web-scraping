@@ -124,6 +124,7 @@ Search APIs that return structured, LLM-friendly results with full-page content.
 - [NetNut](https://netnut.io/) - ISP and residential proxy network.
 - [ZenRows](https://www.zenrows.com/) - Anti-bot proxy and scraping API.
 - [ScraperAPI](https://www.scraperapi.com/) - Proxy rotation and CAPTCHA handling.
+- [FlashIP](https://www.flaship.com/?r=market) - 90M+ real exclusive proxies across 195+ countries and regions: static residential, static datacenter, dynamic residential and dynamic mobile IPs with one dashboard and one API. Paid.
 
 ## Datasets
 
