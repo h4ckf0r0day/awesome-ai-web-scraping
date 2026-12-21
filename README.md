@@ -65,6 +65,7 @@ Managed services that turn URLs into LLM-ready Markdown or JSON. JS rendering, p
 - [Kadoa](https://www.kadoa.com/) - Self-healing extraction that adapts when sites change. Paid.
 - [Expand.ai](https://www.expand.ai/) - Turns any website into a type-safe API. Paid.
 - [Reworkd](https://reworkd.ai/) - Agentic AI for no-code structured extraction. Paid.
+- [PipFeed](https://pipfeed.com/) - Article-to-JSON API: URL in, clean text/Markdown with AI summary, category, and sentiment out. Free trial and paid plans from $4.99/mo.
 
 ## Browser Infrastructure for AI
 
