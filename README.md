@@ -149,6 +149,7 @@ Pre-scraped web data for RAG, training, or benchmarking.
 - [Jina Reader Quickstart](https://jina.ai/reader/) - One-line URL conversion.
 - [LangChain Web Loaders](https://python.langchain.com/docs/integrations/document_loaders/) - Document loaders for web content.
 - [LlamaIndex Web Connectors](https://llamahub.ai/) - Web data connectors for LlamaIndex.
+- [Awesome Web Scraping Skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills) - Curated list of Agent Skills for web scraping, crawling and browser automation. ![GitHub Repo stars](https://img.shields.io/github/stars/The-Web-Scraping-Insider/awesome-web-scraping-skills?style=social)
 
 ## Contributing
 
