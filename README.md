@@ -78,6 +78,8 @@ Headless browsers designed for AI agents and scrapers.
 - [Obscura](https://github.com/h4ckf0r0day/obscura) - Rust-based headless browser. CDP-compatible with Puppeteer and Playwright. Built-in stealth and tracker blocking. ![GitHub Repo stars](https://img.shields.io/github/stars/h4ckf0r0day/obscura?style=social)
 - [Browserable](https://github.com/browserable/browserable) - Open-source, self-hostable browser automation library. ![GitHub Repo stars](https://img.shields.io/github/stars/browserable/browserable?style=social)
 
+- [StaticBox](https://staticbox.co/) - Persistent cloud Chrome on a fixed US residential IP with Streamable HTTP MCP and CDP access for AI agents. Keeps sessions signed in across runs. 7-day free trial, $5/month.
+
 ## No-Code AI Scrapers
 
 Visual or point-and-click tools that use AI to extract data without writing code.
