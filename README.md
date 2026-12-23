@@ -141,6 +141,7 @@ Pre-scraped web data for RAG, training, or benchmarking.
 - [WebSRC](https://x-lance.github.io/WebSRC/) - Dataset for web-based structural reading comprehension.
 - [AXE](https://arxiv.org/abs/2406.06237) - Research on DOM pruning for token-efficient LLM extraction.
 - [NEXT-EVAL](https://arxiv.org/abs/2503.05036) - Benchmark comparing HTML representations for LLM extraction accuracy.
+- [BrowseBench](https://browsebench.com/) - Reproducible benchmarks for browser automation and AI browser agents, with scripts and raw results.
 
 ## Tutorials & Guides
 
