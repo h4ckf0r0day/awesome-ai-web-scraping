@@ -115,6 +115,7 @@ Search APIs that return structured, LLM-friendly results with full-page content.
 - [Brave Search API](https://brave.com/search/api/) - Independent search index.
 - [You.com API](https://api.you.com/) - Web, news, and snippet endpoints.
 - [Kagi Search API](https://help.kagi.com/kagi/api/search.html) - Premium, ad-free search results.
+- [aisearch.sh](https://aisearch.sh/) - Curated directory of AI search engines, web-search APIs for agents, RAG search tools, and web crawlers, with pricing per 1,000 queries and free tiers.
 
 ## Proxy & Anti-Bot Infrastructure
 
