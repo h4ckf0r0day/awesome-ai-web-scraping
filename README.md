@@ -45,6 +45,7 @@ Self-hosted, open-source. Most pair a headless browser with an LLM for schema-ba
 - [ScraperAI](https://github.com/scraperai/scraperai) - AI scraper with auto-detection of page types, pagination, and catalog cards. ![GitHub Repo stars](https://img.shields.io/github/stars/scraperai/scraperai?style=social)
 - [SpiderCreator](https://github.com/carlosplanchon/spidercreator) - Generates Playwright spiders from natural language prompts. ![GitHub Repo stars](https://img.shields.io/github/stars/carlosplanchon/spidercreator?style=social)
 - [PulsarRPA](https://github.com/platonai/pulsarRPA) - AI-powered browser automation and data extraction. ![GitHub Repo stars](https://img.shields.io/github/stars/platonai/pulsarRPA?style=social)
+- [Webcrawl](https://github.com/brainfish-ai/webcrawl) - Open-source, self-hostable engine to search, scrape, map and crawl the web into Markdown, with a CLI and an MCP server. TypeScript. ![GitHub Repo stars](https://img.shields.io/github/stars/brainfish-ai/webcrawl?style=social)
 
 ## Hosted APIs
 
