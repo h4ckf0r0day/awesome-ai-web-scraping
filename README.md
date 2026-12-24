@@ -102,6 +102,8 @@ Visual or point-and-click tools that use AI to extract data without writing code
 - [Apify MCP](https://github.com/apify/actors-mcp-server) - Run any Apify Actor as an MCP tool. ![GitHub Repo stars](https://img.shields.io/github/stars/apify/actors-mcp-server?style=social)
 - [WebScraping.AI MCP](https://webscraping.ai/docs/mcp) - MCP integration for WebScraping.AI's extraction tools.
 
+- [SatsForge L402 API](https://github.com/satsforge-labs/satsforge-l402-api) - Pay-per-call web search, clean Markdown, metadata, DNS/TLS audits and JS rendering for AI agents. 5 free calls per network per day, then 5-35 sats per call or a prepaid 5,000-sat bundle via Bitcoin Lightning. ![GitHub Repo stars](https://img.shields.io/github/stars/satsforge-labs/satsforge-l402-api?style=social)
+
 ## Web Search APIs for LLMs
 
 Search APIs that return structured, LLM-friendly results with full-page content.
