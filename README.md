@@ -65,6 +65,7 @@ Managed services that turn URLs into LLM-ready Markdown or JSON. JS rendering, p
 - [Kadoa](https://www.kadoa.com/) - Self-healing extraction that adapts when sites change. Paid.
 - [Expand.ai](https://www.expand.ai/) - Turns any website into a type-safe API. Paid.
 - [Reworkd](https://reworkd.ai/) - Agentic AI for no-code structured extraction. Paid.
+- [SitePulse AI](https://rapidapi.com/dzuy09/api/sitepulse-ai) - Zero-browser URL-to-Markdown, 0-100 Technical SEO audit, and B2B lead/tech-stack enrichment API. Free tier (50 req/mo), paid plans from $19/mo.
 
 ## Browser Infrastructure for AI
 
@@ -101,6 +102,7 @@ Visual or point-and-click tools that use AI to extract data without writing code
 - [Puppeteer MCP](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer) - Browser automation for scraping and interaction.
 - [Apify MCP](https://github.com/apify/actors-mcp-server) - Run any Apify Actor as an MCP tool. ![GitHub Repo stars](https://img.shields.io/github/stars/apify/actors-mcp-server?style=social)
 - [WebScraping.AI MCP](https://webscraping.ai/docs/mcp) - MCP integration for WebScraping.AI's extraction tools.
+- [SitePulse AI MCP](https://github.com/dzuy09/sitepulse-ai-kit) - Zero-dependency Python stdio MCP server for URL-to-Markdown, Technical SEO audits, B2B lead enrichment, and batch URL analysis.
 
 ## Web Search APIs for LLMs
 
