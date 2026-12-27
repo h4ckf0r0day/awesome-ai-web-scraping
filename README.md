@@ -108,6 +108,7 @@ Search APIs that return structured, LLM-friendly results with full-page content.
 
 - [Exa](https://exa.ai/) - Neural search API. Returns clean content alongside results.
 - [Tavily](https://tavily.com/) - Search API optimized for LLMs and RAG.
+- [TinyFish](https://tinyfish.ai/) - Web search, page fetching, and browser automation APIs for AI agents, with a hosted MCP server.
 - [Linkup](https://www.linkup.so/) - Search API with verified sources.
 - [Perplexity Sonar](https://docs.perplexity.ai/) - Perplexity's online search and answer API.
 - [Serper](https://serper.dev/) - Fast, low-cost Google search API.
