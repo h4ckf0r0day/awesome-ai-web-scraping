@@ -45,6 +45,7 @@ Self-hosted, open-source. Most pair a headless browser with an LLM for schema-ba
 - [ScraperAI](https://github.com/scraperai/scraperai) - AI scraper with auto-detection of page types, pagination, and catalog cards. ![GitHub Repo stars](https://img.shields.io/github/stars/scraperai/scraperai?style=social)
 - [SpiderCreator](https://github.com/carlosplanchon/spidercreator) - Generates Playwright spiders from natural language prompts. ![GitHub Repo stars](https://img.shields.io/github/stars/carlosplanchon/spidercreator?style=social)
 - [PulsarRPA](https://github.com/platonai/pulsarRPA) - AI-powered browser automation and data extraction. ![GitHub Repo stars](https://img.shields.io/github/stars/platonai/pulsarRPA?style=social)
+- [magpie](https://github.com/motherlodelab/magpie) - Go CLI web scraper: fetch to clean Markdown, schema-based extraction, built-in MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/motherlodelab/magpie?style=social)
 
 ## Hosted APIs
 
