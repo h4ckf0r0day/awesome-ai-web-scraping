@@ -101,6 +101,7 @@ Visual or point-and-click tools that use AI to extract data without writing code
 - [Puppeteer MCP](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer) - Browser automation for scraping and interaction.
 - [Apify MCP](https://github.com/apify/actors-mcp-server) - Run any Apify Actor as an MCP tool. ![GitHub Repo stars](https://img.shields.io/github/stars/apify/actors-mcp-server?style=social)
 - [WebScraping.AI MCP](https://webscraping.ai/docs/mcp) - MCP integration for WebScraping.AI's extraction tools.
+- [Data Slayer MCP Hub](https://dataslayer.dev/mcp/) - 32 cookieless social and web scraping Actors on Apify MCP (Instagram, LinkedIn, X, Facebook, TikTok, Reddit, YouTube, Amazon) with opt-in `compactOutput` for LLM context windows. Free Apify monthly tier and pay-per-result pricing.
 
 ## Web Search APIs for LLMs
 
